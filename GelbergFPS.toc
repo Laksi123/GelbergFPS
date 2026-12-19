@@ -1,0 +1,17 @@
+## Interface: 120105, 120107
+## Title: |cff40c0ffGelberg|rFPS
+## Notes: Graphics presets for WoW: Max FPS or Balance. Measures FPS, shows whether you are CPU or GPU limited, finds what causes FPS drops in a key or boss fight and suggests fixes that barely hurt the picture. Restores your old settings in one click. Settings: /gfps
+## Notes-ruRU: Пресеты графики: Макс FPS или Баланс. Замеряет FPS, показывает упор в процессор или видеокарту, находит причины просадок в ключе или бою и предлагает исправления, почти не портящие картинку. Возвращает старые настройки одной кнопкой. Окно: /gfps
+## Author: alexgelberg
+## Version: 0.1.0
+## SavedVariables: GelbergFPSDB
+## IconTexture: Interface\AddOns\GelbergFPS\Media\icon
+## AddonCompartmentFunc: GelbergFPS_OnCompartmentClick
+
+Locale.lua
+Core.lua
+Presets.lua
+Bench.lua
+Analysis.lua
+Minimap.lua
+UI.lua
